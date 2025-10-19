@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat App Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Left panel: Authentication -->
+    <div class="panel" id="authPanel">
+      <div class="brand">
+        <div class="logo">C</div>
+        <div>
+          <h1>Chat Demo</h1>
+          <p class="lead">Local chat demo with animations and hover effects.</p>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <div class="tab active" data-tab="login">Log In</div>
+        <div class="tab" data-tab="register">Register</div>
+      </div>
+
+      <div id="forms">
+        <!-- Login form -->
+        <div class="form-view" id="loginView">
+          <form id="loginForm">
+            <label for="loginUser">Username</label>
+            <input id="loginUser" type="text" required>
+            <label for="loginPass">Password</label>
+            <input id="loginPass" type="password" required>
+            <div class="form-row">
+              <button class="btn btn-primary" type="submit">Sign In</button>
+              <div id="loginMsg" class="muted-sm"></div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Register form -->
+        <div class="form-view" id="registerView" style="display:none;">
+          <form id="registerForm">
+            <label for="regUser">Username</label>
+            <input id="regUser" type="text" required>
+            <label for="regPass">Password</label>
+            <input id="regPass" type="password" required>
+            <label for="regPass2">Confirm Password</label>
+            <input id="regPass2" type="password" required>
+            <div class="form-row">
+              <button class="btn btn-primary" type="submit">Register</button>
+              <div id="regMsg" class="muted-sm"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="panel-footer">
+        <button class="btn" id="clearAll">Clear All Data</button>
+        <button class="btn" id="demoBtn">Create Demo Accounts</button>
+      </div>
+    </div>
+
+    <!-- Right panel: Chat -->
+    <div class="chat-wrap" id="chatWrap">
+      <div class="chat-header">
+        <div class="user-info">
+          <div class="avatar" id="avatar">?</div>
+          <div>
+            <div id="displayName">Not signed in</div>
+            <div class="status" id="displayStatus">Please sign in</div>
+          </div>
+        </div>
+        <button class="btn" id="btnLogout" style="display:none;">Logout</button>
+      </div>
+
+      <div class="messages" id="messages"></div>
+
+      <div class="composer" id="composer" style="display:none;">
+        <input type="text" id="msgInput" placeholder="Type a message and press Enter">
+        <button class="send" id="sendBtn">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
